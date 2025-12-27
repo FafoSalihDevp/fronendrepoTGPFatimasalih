@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+
+
+.Toastify__toast--success .Toastify__toast-icon svg {
+    fill: #8b76d8 !important;
+}
+
+
+.Toastify__toast--error {
+    background: #fee2e2 !important;
+    color: #dc2626 !important;   
+}
